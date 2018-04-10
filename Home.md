@@ -3,7 +3,6 @@ Welcome to the Azure-Webjob-ServiceBus-netCore2.0 wiki!
 Beta package for servicebus and webjob for .net Core 2.0 support
 
 `<Project Sdk="Microsoft.NET.Sdk.Web">`
-
   `<PropertyGroup>`
     `<TargetFramework>netcoreapp2.0</TargetFramework>`
     `<UserSecretsId>aspnet-FDE-F85C6096-FC0E-4DB4-91CE-FE3E5DA4D264</UserSecretsId>`
